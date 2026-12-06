@@ -108,6 +108,8 @@ CSS-lift happens once we can capture real rendered template HTML.
 ## 7. Open items / next steps
 
 - [ ] Get DB access → run the ETL, confirm real URL prefixes, build 301 map.
+- [ ] Before any ETL import, take a fresh DB dump so it includes the edits
+      logged in `LIVE-SITE-CHANGES.md` (changes made on the live WordPress site).
 - [ ] Screaming Frog crawl → SEO snapshot for diffing.
 - [ ] Capture real template HTML → lift CSS for pixel parity.
 - [ ] Decide hosting.
